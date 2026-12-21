@@ -1,4 +1,6 @@
-Software engineering student at Drexel, on the five-year co-op program. Right now I'm building Simplicare. More projects land here soon.
+![Akshar Parmar, software engineering student at Drexel on the five-year co-op program, building Simplicare](assets/profile-banner.png)
+
+Right now I'm building Simplicare. More projects land here soon, and the pinned repos below are the ones worth opening.
 
 ### [Simplicare](https://github.com/AksharParmar/simplicare-mobile)
 
@@ -32,4 +34,4 @@ Internal tooling, sales-workflow automation and AI integrations for an eLearning
 
 </details>
 
-I work mainly in TypeScript, React Native, Python and Appwrite. Open to co-op and internship roles: [akshar1869@gmail.com](mailto:akshar1869@gmail.com)
+I work mainly in TypeScript, React Native, Python and Appwrite. Reach me at [akshar1869@gmail.com](mailto:akshar1869@gmail.com)
